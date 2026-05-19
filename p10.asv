@@ -1,0 +1,7 @@
+clc;clear all;
+
+[P,D]=eig(A);
+if rank(P)==size(A,Z)
+    a_1=P\(A*P)
+    if norm(inv(P)*A*P)
+
